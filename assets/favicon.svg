@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#08291f"/><g transform="translate(4 17) scale(.54)" color="white" style="--accent:#65F49D"><g fill="none" aria-hidden="true">
+        <path d="M36 6v29c0 12-6 17-16 17-6 0-11-2-14-5" stroke="currentColor" stroke-width="10"/>
+        <circle cx="21" cy="21" r="15.2" stroke="currentColor" stroke-width="10"/>
+        <circle cx="65" cy="21" r="15.2" stroke="currentColor" stroke-width="10"/>
+        <circle cx="97" cy="35" r="6.5" fill="var(--accent)"/>
+      </g></g></svg>

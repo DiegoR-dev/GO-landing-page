@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#08291f">
+  <title>GO — Sua rotina a uma mensagem de distância</title>
+  <meta name="description" content="Organize finanças, tarefas e compromissos pelo WhatsApp com o GO, seu assistente pessoal com IA. Conheça os recursos e crie sua conta.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/manrope.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="inicio">
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="whatsapp" viewBox="0 0 24 24">
+      <path d="M20.2 17.4a9.8 9.8 0 1 0-16.6-.5L2.25 22l5.25-1.34a9.8 9.8 0 0 0 12.7-3.26Z"/>
+      <path fill="currentColor" stroke="none" d="M8.1 6.8c-.6 0-1.7 1.2-1.7 2.7 0 2.6 4.2 8 8.9 8 1 0 2.5-.97 2.5-2.4 0-.25-.1-.42-.4-.57l-2.65-1.3c-.3-.14-.5-.1-.7.2l-.95 1.14c-.18.21-.4.23-.65.1a9.53 9.53 0 0 1-3.03-2.82c-.17-.3-.14-.55.06-.78l.72-.9c.15-.2.16-.4.06-.68l-1-2.36c-.14-.28-.34-.39-.61-.39Z"/>
+    </symbol>
+    <symbol id="checks" viewBox="0 0 24 24"><path d="m1.5 12 5 5L17 6m-6 9 2 2L23 6"/></symbol>
+    <symbol id="ok" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="cart" viewBox="0 0 24 24"><path d="M2 3h3l2.2 11a2 2 0 0 0 2 1.6H18a2 2 0 0 0 2-1.5L22 7H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><path d="M21 11.2a9 9 0 0 1-9 9c-1.34 0-2.65-.33-3.8-.8l-5.7 1.9 1.7-5.46A9 9 0 1 1 21 11.2Z"/><path d="M8 10h8m-8 4h5"/></symbol>
+    <symbol id="tasks" viewBox="0 0 24 24"><path d="m3 6 2 2 4-4m-6 9 2 2 4-4m-6 9 2 2 4-4m4-12h8m-8 7h8m-8 7h8"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></symbol>
+    <symbol id="chart" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16M8 16v-4m6 4V5m6 11V9"/></symbol>
+    <symbol id="wallet" viewBox="0 0 24 24"><path d="M20 8V7a1 1 0 0 0-1-1H5a2 2 0 1 1 0-4h12M3 4v14a2 2 0 0 0 2 2h14a1 1 0 0 0 1-1v-2m-2-7h4v5h-4a2.5 2.5 0 0 1 0-5Z"/></symbol>
+    <symbol id="shield" viewBox="0 0 24 24"><path d="M12 22c5-2 8-6 8-11V5l-8-3-8 3v6c0 5 3 9 8 11Zm-4-10 3 3 5-6"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="./" aria-label="GO, início"><svg class="logo" viewBox="0 0 104 58" fill="none" aria-hidden="true">
+        <path d="M36 6v29c0 12-6 17-16 17-6 0-11-2-14-5" stroke="currentColor" stroke-width="10"/>
+        <circle cx="21" cy="21" r="15.2" stroke="currentColor" stroke-width="10"/>
+        <circle cx="65" cy="21" r="15.2" stroke="currentColor" stroke-width="10"/>
+        <circle cx="97" cy="35" r="6.5" fill="var(--accent)"/>
+      </svg></a>
+      <nav class="nav" aria-label="Menu principal" id="menu">
+        <a href="#inicio" aria-current="page">Início</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="btn top-cta" href="login/">Entrar <svg class="icon " aria-hidden="true"><use href="#ne"/></svg></a>
+      <button type="button" id="menu-toggle" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <p class="kicker"><svg class="icon " aria-hidden="true"><use href="#whatsapp"/></svg> Assistente pessoal com IA</p>
+          <h1 id="hero-title">Sua rotina a<br><em>uma mensagem</em><br>de distância.</h1>
+          <p class="lead">Organize suas <strong>finanças, tarefas e compromissos</strong> em uma conversa com o GO no <strong>WhatsApp</strong>.</p>
+          <div class="actions">
+            <a class="btn primary" href="login/#cadastro">Criar conta <svg class="icon " aria-hidden="true"><use href="#right"/></svg></a>
+            <a class="text-link" href="#demonstracao">Ver demonstração <svg class="icon " aria-hidden="true"><use href="#down"/></svg></a>
+          </div>
+        </div>
+        <div class="visual" role="img" aria-label="Exemplo de conversa. O GO organiza uma reunião para amanhã às 14 horas.">
+          <div class="orb"></div>
+          <div class="portrait"><img src="assets/go.webp" width="1165" height="1350" fetchpriority="high" alt=""></div>
+          <svg class="doodle" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+            <g stroke="var(--accent)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m88 109-36-19m57-7-17-36m46 20-1-23"/>
+              <path d="M466 494c31-10 55-49 31-54-26-5-20 47 8 49 30 2 49-27 59-63m-20 15 21-18 9 26" stroke-width="3.7"/>
+            </g>
+            <path d="M512 99q-3 28-27 30 24 2 27 30 3-28 27-30-24-2-27-30Z" fill="#ecfff2"/>
+            <path d="M542 85q-1 14-14 15 13 1 14 15 2-14 14-15-12-1-14-15Z" fill="var(--accent)"/>
+          </svg>
+          <div class="bubble sent" aria-hidden="true">
+            Reunião amanhã às 14h
+            <span class="stamp">10:42 <svg class="icon " aria-hidden="true"><use href="#checks"/></svg></span>
+          </div>
+          <div class="bubble receipt" aria-hidden="true">
+            <div class="received-head"><span class="mini-logo"><svg class="logo" viewBox="0 0 104 58" fill="none" aria-hidden="true">
+        <path d="M36 6v29c0 12-6 17-16 17-6 0-11-2-14-5" stroke="currentColor" stroke-width="10"/>
+        <circle cx="21" cy="21" r="15.2" stroke="currentColor" stroke-width="10"/>
+        <circle cx="65" cy="21" r="15.2" stroke="currentColor" stroke-width="10"/>
+        <circle cx="97" cy="35" r="6.5" fill="var(--accent)"/>
+      </svg></span><b>Reunião agendada</b><span class="verified"><svg class="icon " aria-hidden="true"><use href="#ok"/></svg></span></div>
+            <div class="purchase"><span class="basket"><svg class="icon " aria-hidden="true"><use href="#calendar"/></svg></span><span>Reunião<small>Amanhã</small></span><strong>14h00</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how section" id="como-funciona" aria-labelledby="how-title">
+      <div class="wrap">
+        <p class="label">Como funciona</p>
+        <h2 id="how-title">Você fala. <em>O GO organiza.</em></h2>
+        <ol class="steps">
+          <li><span class="step-icon"><svg class="icon " aria-hidden="true"><use href="#wallet"/></svg></span>
+            <h3>Finanças</h3>
+            <p>Diga “Gastei 35 reais no almoço” para registrar a despesa. Depois, consulte seus gastos e recebimentos.</p>
+          </li>
+          <li><span class="step-icon"><svg class="icon " aria-hidden="true"><use href="#tasks"/></svg></span>
+            <h3>Tarefas</h3>
+            <p>Mande sua lista de afazeres, confira o que falta e avise ao GO quando concluir uma tarefa.</p>
+          </li>
+          <li><span class="step-icon"><svg class="icon " aria-hidden="true"><use href="#calendar"/></svg></span>
+            <h3>Compromissos</h3>
+            <p>Combine uma reunião, anote o horário de uma consulta e pergunte ao GO o que tem na agenda de amanhã.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="recursos" class="examples section" aria-labelledby="examples-title">
+      <div class="wrap examples-inner" id="demonstracao">
+        <div class="controls">
+          <p class="label">Demonstração interativa</p>
+          <h2 id="examples-title">Veja o GO <em>em ação.</em></h2>
+          <p>Escolha um exemplo para ver a conversa.</p>
+          <div class="choices" role="group" aria-label="Simular uma conversa">
+            <button type="button" data-case="expense" aria-pressed="true" aria-controls="transcript"><svg class="icon " aria-hidden="true"><use href="#cart"/></svg>Registrar uma despesa <svg class="icon " aria-hidden="true"><use href="#right"/></svg></button>
+            <button type="button" data-case="task" aria-pressed="false" aria-controls="transcript"><svg class="icon " aria-hidden="true"><use href="#tasks"/></svg>Criar uma lista de tarefas <svg class="icon " aria-hidden="true"><use href="#right"/></svg></button>
+            <button type="button" data-case="appointment" aria-pressed="false" aria-controls="transcript"><svg class="icon " aria-hidden="true"><use href="#calendar"/></svg>Agendar um compromisso <svg class="icon " aria-hidden="true"><use href="#right"/></svg></button>
+            <button type="button" data-case="income" aria-pressed="false" aria-controls="transcript"><svg class="icon " aria-hidden="true"><use href="#wallet"/></svg>Anotar um recebimento <svg class="icon " aria-hidden="true"><use href="#right"/></svg></button>
+            <button type="button" data-case="balance" aria-pressed="false" aria-controls="transcript"><svg class="icon " aria-hidden="true"><use href="#chart"/></svg>Consultar o saldo <svg class="icon " aria-hidden="true"><use href="#right"/></svg></button>
+          </div>
+        </div>
+        <div class="conversation">
+          <div class="contact"><span class="mini-logo"><svg class="logo" viewBox="0 0 104 58" fill="none" aria-hidden="true">
+        <path d="M36 6v29c0 12-6 17-16 17-6 0-11-2-14-5" stroke="currentColor" stroke-width="10"/>
+        <circle cx="21" cy="21" r="15.2" stroke="currentColor" stroke-width="10"/>
+        <circle cx="65" cy="21" r="15.2" stroke="currentColor" stroke-width="10"/>
+        <circle cx="97" cy="35" r="6.5" fill="var(--accent)"/>
+      </svg></span><span>GO<small>Assistente pessoal</small></span><span class="badge">Simulação</span></div>
+          <div id="transcript" aria-live="polite" aria-atomic="true">
+            <div class="bubble sent"><span id="prompt">Gastei R$ 85 no mercado</span><span class="stamp">10:42 <svg class="icon " aria-hidden="true"><use href="#checks"/></svg></span></div>
+            <div class="bubble answer"><b id="answer">Despesa registrada!</b><p id="detail">R$ 85,00 em Alimentação.</p><span class="stamp">10:42</span></div>
+          </div>
+          <p class="caption"><svg class="icon " aria-hidden="true"><use href="#shield"/></svg> Apenas uma simulação. Nenhum dado é enviado.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section" id="duvidas" aria-labelledby="faq-title">
+      <div class="wrap faq-inner">
+        <div>
+          <p class="label">Dúvidas frequentes</p>
+          <h2 id="faq-title">Quer saber <em>mais?</em></h2>
+          <a class="text-link" href="mailto:go.ia@gosuporte.com">go.ia@gosuporte.com <svg class="icon" aria-hidden="true"><use href="#ne"/></svg></a>
+        </div>
+        <div class="questions">
+          <details name="faq"><summary>Como crio minha conta?</summary><p>Selecione <a href="login/#cadastro">Criar conta</a>, informe seu nome, e-mail e senha ou continue com o Google. Se você já se cadastrou, use <a href="login/">Entrar</a>.</p></details>
+          <details name="faq"><summary>Preciso baixar outro aplicativo?</summary><p>O GO reúne suas finanças, tarefas e compromissos no próprio WhatsApp. Para experimentar os exemplos desta página, basta um navegador.</p></details>
+          <details name="faq"><summary>Como organizo minhas tarefas e compromissos?</summary><p>Envie ao GO o que precisa fazer, como “Comprar café”. Para reservar um horário na agenda, inclua o dia e a hora, como “Reunião de equipe amanhã às 14h”. Você pode <a href="#demonstracao">ver os dois exemplos</a>.</p></details>
+          <details name="faq"><summary>O GO acessa minha conta bancária?</summary><p>Não. O GO organiza somente as movimentações que você informa. Ele não consulta seu banco, faz pagamentos ou movimenta dinheiro.</p></details>
+          <details name="faq"><summary>O saldo mostrado é o mesmo da minha conta?</summary><p>O saldo registrado é a diferença entre os recebimentos e as despesas que você informou. Se faltar algum lançamento, o valor pode ser diferente do saldo bancário.</p></details>
+          <details name="faq"><summary>Como ativo o GO no WhatsApp?</summary><p>Depois de <a href="login/">entrar na sua conta</a>, confira se seu número está autorizado. Para começar, envie “iniciar” pelo WhatsApp vinculado. Envie “parar” para pausar as respostas.</p></details>
+          <details name="faq"><summary>Como ficam os meus dados?</summary><p>A demonstração funciona no navegador, sem enviar mensagens. O cadastro exige nome, e-mail e aceite dos termos. O número é solicitado na ativação do WhatsApp. Consulte a <a href="privacidade/">política de privacidade</a> e as <a href="exclusao/">instruções para exclusão de dados</a>.</p></details>
+        </div>
+      </div>
+    </section>
+    <section class="conversion" aria-labelledby="conversion-title">
+      <div class="wrap">
+        <h2 id="conversion-title">Vamos organizar sua rotina?</h2>
+        <a class="btn" href="login/#cadastro">Criar minha conta <svg class="icon " aria-hidden="true"><use href="#right"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="footer-row">
+        <a class="brand" href="./" aria-label="GO, início"><svg class="logo" viewBox="0 0 104 58" fill="none" aria-hidden="true">
+        <path d="M36 6v29c0 12-6 17-16 17-6 0-11-2-14-5" stroke="currentColor" stroke-width="10"/>
+        <circle cx="21" cy="21" r="15.2" stroke="currentColor" stroke-width="10"/>
+        <circle cx="65" cy="21" r="15.2" stroke="currentColor" stroke-width="10"/>
+        <circle cx="97" cy="35" r="6.5" fill="var(--accent)"/>
+      </svg></a>
+        <nav aria-label="Informações institucionais">
+          <a href="privacidade/">Privacidade</a>
+          <a href="termos/">Termos de serviço</a>
+          <a href="exclusao/">Excluir dados</a>
+          <a href="contato/">Contato</a>
+        </nav>
+        <a class="back" href="#inicio" aria-label="Voltar ao topo"><svg class="icon " aria-hidden="true"><use href="#down"/></svg></a>
+      </div>
+      <div class="byline">
+        <span>© 2026 GO. Todos os direitos reservados.</span>
+        <a class="support-email" href="mailto:go.ia@gosuporte.com"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>go.ia@gosuporte.com</a>
+        <span class="company-id">68.712.175 DIEGO ROSA DE SOUZA — CNPJ: <span>68.712.175/0001-65</span></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+.access { min-height: 100vh; min-height: 100svh; display: grid; grid-template-columns: minmax(0, 47fr) minmax(0, 53fr); }
+.welcome { position: relative; padding: 40px clamp(36px, 5vw, 88px); display: flex; flex-direction: column; background: var(--dark); color: white; overflow: hidden; }
+.welcome .brand { width: 76px; }
+.welcome-body { margin: auto 0; padding-block: 40px 0; }
+.welcome-body > p { font-weight: 750; font-size: clamp(2.2rem, min(4.2vw, 6.4vh), 4.8rem); line-height: 1.07; letter-spacing: -.055em; }
+.welcome-body em { color: var(--accent); }
+.welcome .visual { width: min(100%, 47vh, 510px); margin: 34px auto 0; }
+.reminder { position: absolute; display: flex; align-items: center; gap: .85em; bottom: 9%; left: -4%; padding: 1.05em 1.2em; font-weight: 800; font-size: clamp(.78rem, 1vw, .94rem); line-height: 1.45; background: white; border-radius: 1.25em; color: var(--ink); box-shadow: 0 12px 36px #05191024; }
+.reminder .icon:first-child { background: #d4fcdf; width: 2.7em; height: 2.7em; border-radius: .85em; padding: .6em; }
+.reminder .icon:last-child { color: #087842; margin-left: 1em; stroke-width: 3; }
+.reminder small { display: block; color: var(--muted); font-weight: 550; }
+.login-pane { padding: 36px clamp(28px, 5vw, 88px) 30px; display: flex; flex-direction: column; min-width: 0; }
+.desktop-back, .mobile-back, .access-nav { font-size: .9rem; font-weight: 650; }
+.desktop-back { color: #345246; margin: 0; }
+.mobile-back { display: none; }
+.access-card { padding: 0; border-radius: 0; width: min(100%, 420px); margin: auto; padding-block: clamp(24px, 5vh, 78px); }
+.access-card h1 { font-size: clamp(2rem, 3vw, 2.7rem); letter-spacing: -.05em; line-height: 1.12; }
+.access-card h2 { font-size: 1.45rem; margin-top: 34px; letter-spacing: -.035em; }
+.access-card p { overflow-wrap: anywhere; }
+.access-card .google { margin-top: 26px; width: 100%; padding: 14px 16px; background: white; color: #1f1f1f; border: 1px solid #747775; font-size: .94rem; font-weight: 620; letter-spacing: 0; }
+.access-card .google:hover { background: #f0f5f1; }
+.access-card .divider { display: flex; gap: 16px; align-items: center; margin: 20px 0; font-size: .9rem; color: var(--muted); }
+.divider::before, .divider::after { content: ""; height: 1px; flex: 1; background: #cedbd0; }
+.access-card form { margin-top: 18px; gap: 17px; grid-template-columns: minmax(0, 1fr); }
+.access-card .field input { padding: 14px 15px; }
+.access-card input:read-only:not([type=checkbox]) { background: #eaf1ec; }
+.password-control { position: relative; }
+.password-control #password { padding-right: 52px; }
+.password-control button { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); padding: 12px; color: #416250; border-radius: 9px; }
+.password-control button:hover { background: #edf6ec; }
+.access-card small, .access-card #google-note { font-size: .84rem; color: var(--muted); font-weight: 550; }
+.access-card .primary { min-height: 52px; margin-top: 4px; }
+.access-card .switch, .access-card .legacy { text-align: center; margin: 24px auto 0; }
+.access-card .legacy { display: block; font-size: .9rem; }
+.access-card .signout { margin: 30px 0 8px; }
+.access-card #trial-error, .access-card #signup-error { margin-top: 16px; }
+#offline button { margin-top: 26px; }
+.access-nav { color: var(--muted); display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; font-size: .84rem; }
+.access-nav a:hover, .mobile-back:hover { text-decoration: underline; }
+.access :is(a, button):focus-visible { outline-color: #097345; }
+.welcome a:focus-visible { outline-color: var(--accent); }
+@media (max-width: 840px) {
+  .access { display: flex; flex-direction: column; }
+  .welcome { padding: 18px 6%; flex-direction: row; align-items: center; justify-content: space-between; }
+  .welcome .brand { width: 58px; }
+  .welcome-body, .desktop-back { display: none; }
+  .mobile-back { display: block; }
+  .login-pane { padding: 0 6% 26px; flex: 1; }
+  .access-card { padding-block: 38px; }
+}

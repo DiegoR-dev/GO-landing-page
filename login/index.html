@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#08291f">
+  <title>Entrar ou criar conta | GO</title>
+  <meta name="description" content="Entre na sua conta da GO com e-mail e senha ou continue com o Google.">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="preload" href="../assets/manrope.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="login.css">
+  <script src="login.js" defer></script>
+</head>
+<body class="access">
+  <a class="skip" href="#acesso">Ir para o acesso</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="whatsapp" viewBox="0 0 24 24">
+    <symbol id="ok" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></symbol>
+  </svg>
+  <div class="welcome">
+    <a class="brand" href="../" aria-label="GO, início"><svg class="logo" viewBox="0 0 104 58" fill="none" aria-hidden="true">
+        <path d="M36 6v29c0 12-6 17-16 17-6 0-11-2-14-5" stroke="currentColor" stroke-width="10"/>
+        <circle cx="21" cy="21" r="15.2" stroke="currentColor" stroke-width="10"/>
+        <circle cx="65" cy="21" r="15.2" stroke="currentColor" stroke-width="10"/>
+        <circle cx="97" cy="35" r="6.5" fill="var(--accent)"/>
+      </svg></a>
+    <div class="welcome-body" aria-hidden="true">
+      <p>Sua rotina a<br><em>uma mensagem</em><br>de distância.</p>
+      <div class="visual">
+          <div class="orb"></div>
+          <div class="portrait"><img src="../assets/go.webp" width="1165" height="1350" fetchpriority="high" alt=""></div>
+          <svg class="doodle" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+            <g stroke="var(--accent)" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m88 109-36-19m57-7-17-36m46 20-1-23"/>
+              <path d="M466 494c31-10 55-49 31-54-26-5-20 47 8 49 30 2 49-27 59-63m-20 15 21-18 9 26" stroke-width="3.7"/>
+            </g>
+            <path d="M512 99q-3 28-27 30 24 2 27 30 3-28 27-30-24-2-27-30Z" fill="#ecfff2"/>
+            <path d="M542 85q-1 14-14 15 13 1 14 15 2-14 14-15-12-1-14-15Z" fill="var(--accent)"/>
+          </svg>
+        <div class="reminder"><svg class="icon"><use href="#calendar"/></svg><span>Reunião de equipe<small>Amanhã, às 14h</small></span><svg class="icon"><use href="#ok"/></svg></div>
+      </div>
+    </div>
+    <a class="mobile-back" href="../">Voltar ao site</a>
+  </div>
+  <main id="acesso" class="login-pane">
+    <a class="return desktop-back" href="../"><svg class="icon" aria-hidden="true"><use href="#right"/></svg>Voltar ao site</a>
+    <div class="signup-card access-card">
+      <div id="loading" role="status">Verificando o acesso…</div>
+      <noscript>Ative o JavaScript no navegador para entrar.</noscript>
+      <div id="offline" hidden>
+        <h1>Acesso indisponível</h1>
+        <p>Não foi possível conectar ao serviço de login. Tente novamente ou fale com a equipe da GO.</p>
+        <button type="button" class="btn primary" id="retry">Tentar novamente</button>
+      </div>
+      <div id="credentials" hidden>
+        <h1 id="title" tabindex="-1">Entre na sua conta</h1>
+        <p id="subtitle">Acesse o GO com seu e-mail ou sua conta Google.</p>
+        <div id="provider">
+          <button class="btn google" type="button" id="google">
+            <svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true">
+              <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+              <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+              <path fill="#FBBC05" d="M10.53 28.59A14.52 14.52 0 0 1 9.77 24c0-1.59.27-3.13.76-4.59l-7.98-6.19A23.94 23.94 0 0 0 0 24c0 3.88.93 7.54 2.56 10.78z"/>
+              <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.31-8.16 2.31-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+            </svg>
+            Continuar com o Google
+          </button>
+          <p id="google-note" role="status" hidden>O acesso pelo Google ainda não está disponível. Use e-mail e senha.</p>
+          <div class="divider">ou</div>
+        </div>
+        <form id="auth" method="post" action="/api/auth/login">
+          <label class="field" id="name-row" hidden>Nome completo
+            <input type="text" name="full_name" minlength="3" maxlength="120" autocomplete="name" disabled>
+          </label>
+          <label class="field">E-mail
+            <input type="email" name="email" maxlength="254" autocomplete="username" required>
+          </label>
+          <div class="field" id="password-row">
+            <label for="password">Senha</label>
+            <div class="password-control">
+              <input type="password" id="password" name="password" maxlength="256" autocomplete="current-password" required>
+              <button type="button" id="reveal" aria-label="Mostrar senha" aria-pressed="false">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path id="strike" d="M3 3l18 18" hidden/></svg>
+              </button>
+            </div>
+            <small id="password-tip" hidden>Use pelo menos 12 caracteres.</small>
+          </div>
+          <label id="agree" class="check" hidden>
+            <input type="checkbox" name="accepted" disabled>
+            <span>Aceito os <a href="../termos/" target="_blank" rel="noopener">Termos de Serviço</a> e li a <a href="../privacidade/" target="_blank" rel="noopener">Política de Privacidade</a>.</span>
+          </label>
+          <p id="auth-error" role="alert"></p>
+          <button type="submit" class="btn primary" disabled><span id="submit-label">Entrar</span> <svg class="icon" aria-hidden="true"><use href="#right"/></svg></button>
+        </form>
+        <p class="switch"><span id="switch-label">Ainda não tem conta?</span> <a id="switch" class="join-link" href="#cadastro">Criar conta</a></p>
+      </div>
+      <section id="account" hidden>
+        <h1 id="greeting" tabindex="-1">Minha conta</h1>
+        <p id="identity"></p>
+        <p id="invite" hidden>O teste no WhatsApp é por convite. <a class="join-link" href="mailto:go.ia@gosuporte.com?subject=Interesse%20no%20GO">Solicitar convite</a></p>
+        <button class="signout join-link" type="button" id="logout">Sair da conta</button>
+        <p id="logout-error" role="alert"></p>
+      </section>
+      <button class="legacy join-link" id="legacy" type="button" hidden>Ver teste deste navegador</button>
+    </div>
+    <nav class="access-nav" aria-label="Ajuda e informações">
+      <a href="../privacidade/">Privacidade</a>
+      <a href="../termos/">Termos</a>
+      <a href="mailto:go.ia@gosuporte.com">Ajuda</a>
+    </nav>
+  </main>
+</body>
+</html>
